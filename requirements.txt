@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+scipy
+opencv-python
+mediapipe
+pyvista
+open3d
+trimesh
+pyrender
+imageio
+imageio-ffmpeg
+tqdm
+chumpy
